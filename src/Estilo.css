@@ -1,0 +1,62 @@
+/* Centraliza tudo no meio da tela */
+.tela-toda {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #121212;
+  margin: 0;
+}
+
+/* A caixa do formulário */
+.caixa-formulario {
+  background-color: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+}
+
+h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: sans-serif;
+}
+
+/* Estilo dos Inputs */
+.input-custom {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background-color: #2b2b2b;
+  color: white;
+  outline: none;
+}
+
+/* Container dos botões com espaço entre eles */
+.area-botoes {
+  display: flex;
+  gap: 15px; /* AFasta os botões */
+  margin-top: 10px;
+}
+
+/* Estilo dos Botões */
+.btn-custom {
+  flex: 1; /* Faz os dois terem o mesmo tamanho */
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  filter: brightness(1.2);
+}
